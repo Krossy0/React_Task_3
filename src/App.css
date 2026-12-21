@@ -1,38 +1,147 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.header {
+    background: #172554;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.header p {
+    color: lightblue;
+    margin-top: 5px;
 }
 
-.App-link {
-  color: #61dafb;
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.form-container,
+.student-container {
+    width: 450px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.card-heading {
+    margin-bottom: 25px;
+}
+
+.card-heading p {
+    color: gray;
+    margin-top: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 70px 10px;
+}
+
+.empty-state p {
+    color: gray;
+    margin-top: 10px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+
+.avatar {
+    background: #dbeafe;
+    color: #2563eb;
+    padding: 20px;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+.status {
+    color: green;
+    font-size: 12px;
+}
+
+.profile-header h1 {
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+.details {
+    margin-top: 25px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-item span {
+    color: gray;
+    font-size: 13px;
+}
+
+.success-message {
+    background: #dcfce7;
+    color: green;
+    padding: 12px;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    color: gray;
+    padding: 20px;
 }

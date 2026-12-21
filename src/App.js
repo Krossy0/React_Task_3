@@ -1,25 +1,42 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import StudentForm from "./components/StudentForm.js";
+import StudentInfo from "./components/StudentInfo";
+import "./App.css";
 
-function App() {
+export default function App() {
+  const [formData, setFormData] = useState({
+    fullName: "",
+    studentId: "",
+    email: "",
+    university: "",
+    faculty: "",
+  });
+
+  const [student, setStudent] = useState(null);
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+
+    setFormData({
+      ...formData,
+      [name]: value,
+    });
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    setStudent(formData);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container">
+      <StudentForm
+        formData={formData}
+        handleChange={handleChange}
+        handleSubmit={handleSubmit}
+      />
+
+      <StudentInfo student={student} />
     </div>
   );
 }
-
-export default App;
